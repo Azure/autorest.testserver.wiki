@@ -2,7 +2,7 @@ If you don't know what the autorest testserver is, this is a good place to start
 
 # Overview
 
-The autorest testserver has for ambition to start a localhost webserver on your machine, that mocks some of the most common scenarios of RestAPI that autorest has to implement. This includes (not exclusive):
+The autorest testserver has for ambition to start a localhost webserver on your machine, that mocks some of the most common scenarios of RestAPI that autorest has to implement. This includes (not exhaustive):
 - Type parsing (date, boolean, etc.)
 - All kinds of parameters (query, headers, etc.)
 - Autorest extensions (x-ms-skip-url-encode, etc.)
