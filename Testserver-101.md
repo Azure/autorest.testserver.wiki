@@ -32,14 +32,14 @@ By default the testserver is starting on port 3000, but you can set the env vari
 
 The testserver comes with a set of Swagger that you should used to generate your clients. If you install the testserver as a dev dependency, they can be found in `node_modules\@microsoft.azure\autorest.testserver\swagger`
 
-There is no special flags to use for those Swaggers, but the following one should be generated using the `azure-arm:true` flag:
-  head.json
-  head-exceptions.json
-  lro.json
-  subscriptionId-apiVersion.json
-  paging.json
-  custom-baseUrl-paging.json
-  azure-special-properties.json
+There is no special flags to use for those Swaggers, but the following ones should be generated using the `azure-arm:true` flag:
+- head.json
+- head-exceptions.json
+- lro.json
+- subscriptionId-apiVersion.json
+- paging.json
+- custom-baseUrl-paging.json
+- azure-special-properties.json
 
 ### Writing tests
 
