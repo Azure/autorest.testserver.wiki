@@ -27,8 +27,8 @@ Scenarios:
 
 ## Service driven evolution
 
-Initial Swagger: https://github.com/Azure/autorest.testserver/blob/main/swagger/llc_initial.json
-Updated Swagger: https://github.com/Azure/autorest.testserver/blob/main/swagger/llc_update1.json
+- Initial Swagger: https://github.com/Azure/autorest.testserver/blob/main/swagger/llc_initial.json
+- Updated Swagger: https://github.com/Azure/autorest.testserver/blob/main/swagger/llc_update1.json
 
 Scenarios:
 - A required query parameter becomes optional
