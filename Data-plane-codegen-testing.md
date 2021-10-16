@@ -18,11 +18,14 @@ For the following scenarios, it is not asked that the codegen generate code that
 
 Swagger input: https://github.com/Azure/autorest.testserver/blob/main/swagger/llc-customization.json
 
-Scenarios:
+Example of scenarios:
 - Improve a GET method that return raw JSON to return a model
 - Improve a PUT polling method that return raw JSON to return a model
 - Improve a GET paging method that return raw JSON to return a model
 - Improve a POST method that reads a raw JSON to accept a model
+
+The full list can be found here:
+https://microsoft.sharepoint.com/:x:/t/AzureDeveloperExperience/EX8EMNJ1RyRIkqzrQUUbyoUBo6c_EW05tisOsdTtxxhqVw?e=CSYlhn
 
 
 ## Service driven evolution
@@ -32,6 +35,8 @@ Scenarios:
 
 It is recommended to run those scenarios to generate the SDK with the initial file, and to generate a second time with the update file in place (like if the second file was added later as a new APIVersion). It's important to do it this way, since we are testing what happen when SDK are regenerating from a new Swagger.
 
-Scenarios:
+Example of scenarios:
 - A required query parameter becomes optional
 
+The full list can be found here:
+https://microsoft.sharepoint.com/:x:/t/AzureDeveloperExperience/EX8EMNJ1RyRIkqzrQUUbyoUBo6c_EW05tisOsdTtxxhqVw?e=CSYlhn
