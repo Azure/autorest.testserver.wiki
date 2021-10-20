@@ -35,8 +35,13 @@ https://microsoft.sharepoint.com/:x:/t/AzureDeveloperExperience/EX8EMNJ1RyRIkqzr
 
 It is recommended to run those scenarios to generate the SDK with the initial file, and to generate a second time with the update file in place (like if the second file was added later as a new APIVersion). It's important to do it this way, since we are testing what happen when SDK are regenerating from a new Swagger.
 
+Scenarios here are considered acceptable from an [Azure breaking change policy](HTTP://AKA.MS/AZBREAKINGCHANGESPOLICY)
+
 Example of scenarios:
-- A required query parameter becomes optional
+- A method gets a new optional parameter
+- A new method is added (new path)
+- A new method is added (path existed in the Swagger)
+- A new body type is added (was JSON, and now JSON + JPEG).
 
 The full list can be found here:
 https://microsoft.sharepoint.com/:x:/t/AzureDeveloperExperience/EX8EMNJ1RyRIkqzrQUUbyoUBo6c_EW05tisOsdTtxxhqVw?e=CSYlhn
