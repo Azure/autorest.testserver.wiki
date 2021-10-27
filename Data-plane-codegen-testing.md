@@ -23,6 +23,7 @@ Example of scenarios:
 - Improve a PUT polling method that return raw JSON to return a model
 - Improve a GET paging method that return raw JSON to return a model
 - Improve a POST method that reads a raw JSON to accept a model
+- Breaking the glass / escape hatch. Call an API that has no Swagger definition.
 
 The full list can be found here:
 https://microsoft.sharepoint.com/:x:/t/AzureDeveloperExperience/EX8EMNJ1RyRIkqzrQUUbyoUBo6c_EW05tisOsdTtxxhqVw?e=CSYlhn
