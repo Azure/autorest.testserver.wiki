@@ -16,7 +16,7 @@ For the following scenarios, it is not asked that the codegen generate code that
 
 ## Developer driven evolution 
 
-Swagger input: https://github.com/Azure/autorest.testserver/blob/main/swagger/llc-customization.json
+Swagger input: https://github.com/Azure/autorest.testserver/blob/main/swagger/dpg-customization.json
 
 Example of scenarios:
 - Improve a GET method that return raw JSON to return a model
@@ -31,8 +31,8 @@ https://microsoft.sharepoint.com/:x:/t/AzureDeveloperExperience/EX8EMNJ1RyRIkqzr
 
 ## Service driven evolution
 
-- Initial Swagger: https://github.com/Azure/autorest.testserver/blob/main/swagger/llc_initial.json
-- Updated Swagger: https://github.com/Azure/autorest.testserver/blob/main/swagger/llc_update1.json
+- Initial Swagger: https://github.com/Azure/autorest.testserver/blob/main/swagger/dpg_initial.json
+- Updated Swagger: https://github.com/Azure/autorest.testserver/blob/main/swagger/dpg_update1.json
 
 It is recommended to run those scenarios to generate the SDK with the initial file, and to generate a second time with the update file in place (like if the second file was added later as a new APIVersion). It's important to do it this way, since we are testing what happen when SDK are regenerating from a new Swagger.
 
