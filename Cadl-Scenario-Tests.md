@@ -20,6 +20,8 @@ The goal of the testserver is to define scenarios that needs to be supported in 
 
 
 ```cadl
+import "@azure-tools/cadl-scenario-lib";
+
 @category("vanilla")
 @route("/strings")
 namespace StringScenarios;
@@ -29,3 +31,22 @@ namespace StringScenarios;
 @scenarioDoc("In this scenario the Client should expect a string matching 'abc' to be returned.")
 @get @route("/simple") op returnString(): string;
 ```
+
+
+Decorators that should be provided in this test library `@azure-tools/cadl-scenario-lib`: 
+- `@scenarioName`: Specify the name of the scenario that will show up in the compatibility table.
+- `@scenarioDoc`: Specify how to implement this scenario. Differ from `@doc` which describe the scenario to the end user.
+- `@category`: Specify which category this scenario file(or operation belong to) should be consistent with the folder structure.
+
+
+## Compatibility table
+With all this information, a detailed compatiblity table should be able to be produced by compiling each one of the scenarios and extracting the cases. Providing something like
+
+| Scenario                     | CSharp | Python | Go  | Java | TS/JS |
+| ---------------------------- | ------ | ------ | --- | ---- | ----- |
+| Vanilla                      |
+| `get_string`                 | ✅     | ✅     | ✅  | ✅   | ✅    |
+| `put_string`                 | ✅     | ✅     | ✅  | ✅   | ✅    |
+| Azure                        |
+| `pageable_nextLink`          | ✅     | ✅     | ✅  | ✅   | ✅    |
+| `pageable_continuationToken` | ❌     | ✅     | ✅  | ✅   | ✅    |
